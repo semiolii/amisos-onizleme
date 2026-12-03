@@ -1810,3 +1810,12 @@ body.kilit .wa-sabit{display:none}
 @keyframes e404Yak{from{transform:scale(1.12)}to{transform:scale(1.04)}}
 @media (prefers-reduced-motion:reduce){.e404>img,.e404-ic{animation:none}}
 @media (max-width:560px){.e404-b a{flex:1 1 100%}}
+
+/* Mobil logo şeridi: sıkı ve eşit aralık */
+@media (max-width:640px){
+.ref-yol{gap:30px}
+.ref-yol li{width:auto;height:60px}
+.ref-yol img{max-width:108px;max-height:52px}
+.ref-yol.kayiyor{animation-duration:22s}
+@keyframes ref-kay{to{transform:translateX(calc(-50% - 15px))}}
+}
