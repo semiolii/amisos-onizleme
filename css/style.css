@@ -1819,3 +1819,12 @@ body.kilit .wa-sabit{display:none}
 .ref-yol.kayiyor{animation-duration:22s}
 @keyframes ref-kay{to{transform:translateX(calc(-50% - 15px))}}
 }
+
+/* Mobil rakamlar: dört ayrı kart, kesişen çizgi yok */
+@media (max-width:900px){
+.rakam{padding-block:24px}
+.rakam-ic{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:0;padding-bottom:0;align-items:stretch}
+.rakam-ic .rk{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:18px 12px;text-align:center;background:#fff;border:1px solid var(--cizgi);border-radius:6px}
+.rakam-ic .rk b{font-size:2.2rem}
+.rakam-ic .rk span{max-width:none;font-size:.86rem;line-height:1.4}
+}
